@@ -14,7 +14,7 @@
   ],
   "template": "standalone@1.0.0",
   "created": "2026-04-07T05:14:34Z",
-  "updated": "2026-06-25T06:01:25Z",
+  "updated": "2026-12-31T05:08:23Z",
   "categories": [
     {
       "main_category": "Interface Controllers",
@@ -193,18 +193,6 @@
       ]
     }
   ],
-  "parameters": [
-    {
-      "parameter_info": {
-        "name": "NUM_PWM",
-        "type": "int",
-        "description": "Number of PWM channels (fixed at 6 in current implementation)"
-      },
-      "constraints": {
-        "default": 6
-      }
-    }
-  ],
   "branding": {
     "provider": "Vyges IP Catalog",
     "website": "https://github.com/vyges-ip/riscduino-pwm"
@@ -222,6 +210,8 @@
         "description": "Upstream project's testbench harness — see source repo."
       }
     ],
-    "coverage": "functional"
-  }
+    "coverage": "functional",
+    "status": "untested"
+  },
+  "_note": "Six PWM channels, fixed in the RTL: there are no parameters."
 }
