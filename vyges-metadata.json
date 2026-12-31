@@ -14,7 +14,7 @@
   ],
   "template": "standalone@1.0.0",
   "created": "2026-04-07T05:14:34Z",
-  "updated": "2026-12-31T05:08:23Z",
+  "updated": "2026-12-31T05:42:04Z",
   "categories": [
     {
       "main_category": "Interface Controllers",
@@ -191,6 +191,24 @@
           "width": 1
         }
       ]
+    },
+    {
+      "type": "clock",
+      "signals": [
+        {
+          "name": "mclk",
+          "direction": "input"
+        }
+      ]
+    },
+    {
+      "type": "reset",
+      "signals": [
+        {
+          "name": "h_reset_n",
+          "direction": "input"
+        }
+      ]
     }
   ],
   "branding": {
@@ -213,5 +231,6 @@
     "coverage": "functional",
     "status": "untested"
   },
-  "_note": "Six PWM channels, fixed in the RTL: there are no parameters."
+  "_note": "Six PWM channels, fixed in the RTL: there are no parameters.",
+  "top_module": "pwm_top"
 }
